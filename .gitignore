@@ -1,0 +1,13 @@
+npm_modules
+npm_modules/*
+node_modules
+node_modules/*
+.env
+logs/*
+logs
+# examples/*
+# examples
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
